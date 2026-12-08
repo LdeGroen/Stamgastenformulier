@@ -7,7 +7,7 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'ctf-green': '#20747F', // De custom kleur van het festival
+        'ctf-green': '#2A8085', // De custom kleur van het festival
         'ctf-dark-green': '#1a5c66', // Een donkerdere variant voor hover-effecten
       },
       fontFamily: {

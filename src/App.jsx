@@ -10,9 +10,9 @@ import { API_URL } from 'ctf-ui/api';
 
 // --- Styling Constanten (ongewijzigd) ---
 const theme = {
-  primaryColor: 'text-[#20747f]',
+  primaryColor: 'text-[#2a8085]',
   accentColor: 'bg-orange-400 hover:bg-orange-500',
-  inputFocus: 'focus:ring-2 focus:ring-[#20747f] focus:border-transparent',
+  inputFocus: 'focus:ring-2 focus:ring-[#2a8085] focus:border-transparent',
 };
 
 // --- Vertalingen Object (Aangepast voor nieuwe flow) ---
@@ -121,7 +121,7 @@ const translations = {
 // --- De Componenten ---
 
 const LanguageSwitcher = ({ language, setLanguage }) => {
-  const activeClass = 'bg-[#20747f] text-white';
+  const activeClass = 'bg-[#2a8085] text-white';
   const inactiveClass = 'bg-gray-200 text-gray-700 hover:bg-gray-300';
   
   return (
@@ -260,7 +260,7 @@ const StamgastForm = ({ content, taal, onBack }) => {
                 value="50"
                 checked={amountOption === '50'}
                 onChange={(e) => setAmountOption(e.target.value)}
-                className="h-5 w-5 text-[#20747f] focus:ring-[#20747f] focus:ring-2 border-gray-300"
+                className="h-5 w-5 text-[#2a8085] focus:ring-[#2a8085] focus:ring-2 border-gray-300"
               />
               <label htmlFor="amount50" className="ml-2 text-gray-700">{content.amountOption50}</label>
             </div>
@@ -272,7 +272,7 @@ const StamgastForm = ({ content, taal, onBack }) => {
                 value="custom"
                 checked={amountOption === 'custom'}
                 onChange={(e) => setAmountOption(e.target.value)}
-                className="h-5 w-5 text-[#20747f] focus:ring-[#20747f] focus:ring-2 border-gray-300"
+                className="h-5 w-5 text-[#2a8085] focus:ring-[#2a8085] focus:ring-2 border-gray-300"
               />
               <label htmlFor="amountCustom" className="ml-2 text-gray-700">{content.amountOptionCustom}</label>
             </div>
@@ -305,7 +305,7 @@ const StamgastForm = ({ content, taal, onBack }) => {
         </div>
 
         <div className="md:col-span-2 flex items-center mt-4">
-            <input type="checkbox" id="Machtiging" name="Machtiging" checked={formData.Machtiging} onChange={handleChange} required className={`h-5 w-5 mr-3 rounded border-gray-300 focus:ring-transparent text-[#20747f]`} />
+            <input type="checkbox" id="Machtiging" name="Machtiging" checked={formData.Machtiging} onChange={handleChange} required className={`h-5 w-5 mr-3 rounded border-gray-300 focus:ring-transparent text-[#2a8085]`} />
             <label htmlFor="Machtiging" className="text-gray-600">{content.authorization}</label>
         </div>
       </div>
@@ -358,7 +358,7 @@ function App() {
   const qrToken = (window.location.pathname.match(/^\/qr\/([A-Za-z0-9]+)/) || [])[1];
   if (qrToken) {
     return (
-      <div className="min-h-screen bg-[#20747f] font-sans flex items-start justify-center p-4 sm:p-6 md:p-10">
+      <div className="min-h-screen bg-[#2a8085] font-sans flex items-start justify-center p-4 sm:p-6 md:p-10">
         <div className="w-full max-w-xl bg-white rounded-xl shadow-2xl p-6 sm:p-8 relative">
           <LanguageSwitcher language={language} setLanguage={setLanguage} />
           <Betaalstatus token={qrToken} taal={language} />
@@ -368,7 +368,7 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[#20747f] font-sans flex items-start justify-center p-4 sm:p-6 md:p-10">
+    <div className="min-h-screen bg-[#2a8085] font-sans flex items-start justify-center p-4 sm:p-6 md:p-10">
       <div className="w-full max-w-4xl bg-white rounded-xl shadow-2xl p-6 sm:p-8 md:p-12 relative">
         <LanguageSwitcher language={language} setLanguage={setLanguage} />
         {!showForm ? (

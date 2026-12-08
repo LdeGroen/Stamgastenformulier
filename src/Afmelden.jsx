@@ -56,7 +56,7 @@ export default function Afmelden({ token }) {
     return (
         <div className="min-h-screen bg-gray-50 flex items-start justify-center p-4 sm:p-8">
             <div className="bg-white rounded-2xl shadow-sm w-full max-w-lg overflow-hidden">
-                <div className="bg-[#20747f] text-white px-7 py-6">
+                <div className="bg-[#2a8085] text-white px-7 py-6">
                     <div className="text-xs uppercase tracking-wide opacity-80">Café Theater Festival</div>
                     <h1 className="text-2xl font-bold mt-1">Stamgastbijdrage stopzetten</h1>
                 </div>
@@ -78,7 +78,7 @@ export default function Afmelden({ token }) {
                             </p>
                             <p className="text-gray-500 text-sm mt-4">
                                 Van gedachten veranderd? Je bent altijd welkom terug via{' '}
-                                <a href="https://stamgast.cafetheaterfestival.nl" className="text-[#20747f] underline">
+                                <a href="https://stamgast.cafetheaterfestival.nl" className="text-[#2a8085] underline">
                                     stamgast.cafetheaterfestival.nl
                                 </a>.
                             </p>
@@ -113,7 +113,7 @@ export default function Afmelden({ token }) {
                                     placeholder="Wil je er iets bij zeggen? (optioneel)"
                                     rows={3}
                                     maxLength={800}
-                                    className="mt-3 w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-[#20747f] focus:border-transparent"
+                                    className="mt-3 w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-[#2a8085] focus:border-transparent"
                                 />
                             </div>
 
@@ -129,7 +129,7 @@ export default function Afmelden({ token }) {
 
                             <p className="text-xs text-gray-400 mt-4">
                                 Liever iets anders? Als je alleen het bedrag wilt aanpassen, mail ons via{' '}
-                                <a href="mailto:stamgasten@cafetheaterfestival.nl" className="text-[#20747f] underline">
+                                <a href="mailto:stamgasten@cafetheaterfestival.nl" className="text-[#2a8085] underline">
                                     stamgasten@cafetheaterfestival.nl
                                 </a> — dan hoef je niet helemaal te stoppen.
                             </p>
