@@ -55,7 +55,8 @@ const translations = {
       privacyItems: [
         'We bewaren alleen wat nodig is, en alleen zolang je stamgast bent: je rekeningnummer en naam om de jaarlijkse bijdrage af te schrijven, je adres om het stamgastenspeldje op te sturen, je e-mailadres voor stamgasten-updates en je telefoonnummer om belangrijke wijzigingen door te geven.',
         'Meld je je af als stamgast? Dan verwijderen we je acht weken later volledig uit ons systeem. Die acht weken zijn nodig omdat een laatste afschrijving in die tijd nog teruggeboekt kan worden. Daarna bewaren we geen gegevens meer.',
-        'Afmelden of je gegevens inzien kan altijd via info@cafetheaterfestival.nl.',
+        'De eerste betaling loopt via Tikkie van ABN AMRO. Tikkie is zelf verantwoordelijk voor de betaalgegevens die het daarvoor verwerkt; wij krijgen alleen terug of je hebt betaald.',
+        'Afmelden of je gegevens inzien kan altijd via privacy@cafetheaterfestival.nl.',
       ],
       submitButton: 'Word stamgast & betalen',
       submitting: 'Verwerken...',
@@ -105,7 +106,8 @@ const translations = {
       privacyItems: [
         'We only store what is necessary, and only for as long as you are a Stamgast: your bank account number and name to collect the annual contribution, your address to send the Stamgast pin, your email address for Stamgast updates and your phone number to inform you of important changes.',
         'If you cancel your Stamgast membership, we completely remove you from our system eight weeks later. We need those eight weeks because a final direct debit can still be reversed during that time. After that, we keep no data.',
-        'You can cancel or request access to your data at any time via info@cafetheaterfestival.nl.',
+        'The first payment is made via Tikkie by ABN AMRO. Tikkie is itself responsible for the payment details it processes for this; we only learn whether you have paid.',
+        'You can cancel or request access to your data at any time via privacy@cafetheaterfestival.nl.',
       ],
       submitButton: 'Become a Regular & Pay',
       submitting: 'Processing...',
