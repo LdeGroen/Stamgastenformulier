@@ -266,7 +266,7 @@ export default function Ophogen({ token }) {
 function Kader({ kop, children }) {
     return (
         <div className="min-h-screen bg-gray-50 flex items-start justify-center p-4 sm:p-8">
-            <div className="bg-white rounded-2xl shadow-sm w-full max-w-lg overflow-hidden">
+            <div className="bg-white rounded-2xl shadow-xs w-full max-w-lg overflow-hidden">
                 <div className="bg-[#9f4493] text-white px-7 py-6">
                     <div className="text-xs uppercase tracking-wide opacity-80">Café Theater Festival</div>
                     <div className="text-xl font-bold mt-1">{kop || 'Je Stamgastbijdrage'}</div>
